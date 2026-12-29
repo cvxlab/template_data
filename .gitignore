@@ -1,0 +1,21 @@
+# Operating-system and Office temporary files
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+
+# Local environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+local_settings.*
+
+# Raw inputs and prepared tables are deliberately not excluded globally.
+# Add exact paths only when their storage policy is documented in README.md.

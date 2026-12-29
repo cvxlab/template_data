@@ -1,0 +1,16 @@
+* text=auto
+*.md text eol=lf
+*.csv text eol=lf
+*.tsv text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.py text eol=lf
+*.m text eol=lf
+
+# Treat workbook and report containers as binary files.
+*.xlsx binary
+*.xlsm binary
+*.xlsb binary
+*.xls binary
+*.pbix binary
+*.pdf binary
